@@ -1,5 +1,7 @@
-myenv/
 __pycache__/
-*.pyc
-.vscode/
+.pytest_cache/
 .ipynb_checkpoints/
+.vscode/
+.venv/
+myenv/
+1661*.txt

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who's next?</title>
+  <meta name="description" content="A neural network that has read one book, The Adventures of Sherlock Holmes, lines up five suspects for the next word. Runs in your browser.">
+  <meta name="theme-color" content="#ffc629">
+  <meta property="og:title" content="Who's next?">
+  <meta property="og:description" content="A neural network that has read one book lines up five suspects for the next word.">
+  <meta property="og:image" content="https://vasudevcodereaper.github.io/Next-Word-Predictor/img/page.png">
+  <link rel="icon" href="img/icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="stage">
+      <header>
+        <span>Next Word Predictor</span>
+        <a href="https://github.com/VasudevCodeReaper/Next-Word-Predictor">Code on GitHub</a>
+      </header>
+
+      <div class="title">
+        <h1>Who's next?</h1>
+        <p>This neural network has read one book, <i>The Adventures of Sherlock Holmes</i>. Write a few words and five suspects line up for the next one. The taller, the likelier.</p>
+      </div>
+
+      <label class="tape" id="tape">
+        <input id="text" type="text" aria-label="Your sentence" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="send" maxlength="4000">
+        <span class="written" aria-hidden="true"><span id="written"></span></span>
+        <span class="next" aria-hidden="true"><i class="caret"></i><span id="ghost"></span></span>
+      </label>
+
+      <div class="lineup">
+        <div class="wall" id="wall" aria-hidden="true"></div>
+        <div class="suspects" id="suspects"></div>
+      </div>
+
+      <div class="controls">
+        <button id="auto" aria-pressed="false">Let it write</button>
+        <button id="line">Another line</button>
+        <p id="note"></p>
+      </div>
+      <p class="hidden" id="spoken" role="status"></p>
+    </section>
+
+    <section class="cases">
+      <div>
+        <h2>100 cases, <span id="solved"></span> solved at first sight</h2>
+        <ul id="key"></ul>
+        <p id="facts"></p>
+      </div>
+      <div class="hats" id="hats" aria-hidden="true"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>The book is by Arthur Conan Doyle, 1892. Nothing you write leaves this page.</p>
+    <p><a href="https://vasudevcodereaper.github.io">Vasudev Varshney</a></p>
+  </footer>
+
+  <script src="model.js"></script>
+  <script src="test.js"></script>
+  <script src="predict.js"></script>
+  <script src="figures.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
